@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6C73G5QBJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-L6C73G5QBJ');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>커버드콜 ETF 배당금 세금 — 옵션 프리미엄 비과세·분배락 원리 (2026) | 배당설계</title>
+<meta name="description" content="국내주식 커버드콜 ETF 분배금은 배당 재원만 15.4% 과세되고 옵션 프리미엄 재원은 비과세입니다(소득세법 시행령 제26조의2 제4항). 과세 비중별 실제 세금, 분배락·지급기준일·지급일 원리, 1억·3억 투자금별 세금, 일반·ISA·연금 계좌 비교까지 2026년 기준으로 정리했습니다.">
+<meta name="keywords" content="커버드콜 ETF 세금, 커버드콜 분배금 과세, 옵션 프리미엄 비과세, 과표기준가, 분배락, 지급기준일, 지급일, KODEX 200타겟위클리커버드콜, 커버드콜 ISA 세금, 배당소득 15.4%, 금융소득 2000만원">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://baedang-lab.github.io/baedang/covered-call-etf-tax.html">
+<meta property="og:title" content="커버드콜 ETF 배당금 세금 — 옵션 프리미엄 비과세와 분배락 원리 (2026)">
+<meta property="og:description" content="같은 100만원 분배금인데 세금이 0원에서 15만 4,000원까지. 과세 비중과 과표기준가, 분배락 일정까지 표로 정리했습니다.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://baedang-lab.github.io/baedang/covered-call-etf-tax.html">
+<meta property="og:image" content="https://baedang-lab.github.io/baedang/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="배당설계">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="커버드콜 ETF 배당금 세금 — 옵션 프리미엄 비과세·분배락 원리 (2026)">
+<meta name="twitter:description" content="국내주식형은 배당 재원만 15.4%, 해외지수형은 분배금 전액 과세. 과세 비중별 세금 계산과 계좌별 비교.">
+<meta name="twitter:image" content="https://baedang-lab.github.io/baedang/assets/og-card.png">
+<meta name="theme-color" content="#1b4dff">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231b4dff'/><path d='M14 46V32m12 14V22m12 24V38m12 8V16' stroke='white' stroke-width='6' stroke-linecap='round'/></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "커버드콜 ETF 배당금 세금 — 옵션 프리미엄 비과세·분배락 원리 (2026)",
+      "description": "국내주식 커버드콜 ETF의 분배금 재원별 과세 구분, 과세 비중별 실제 세금, 분배락·지급기준일·지급일 원리, 투자금별 세금과 계좌 비교.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "mainEntityOfPage": "https://baedang-lab.github.io/baedang/covered-call-etf-tax.html",
+      "image": "https://baedang-lab.github.io/baedang/assets/og-card.png",
+      "author": { "@type": "Person", "name": "신정호" },
+      "publisher": { "@type": "Organization", "name": "배당설계" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "계산기", "item": "https://baedang-lab.github.io/baedang/" },
+        { "@type": "ListItem", "position": 2, "name": "커버드콜 ETF 세금", "item": "https://baedang-lab.github.io/baedang/covered-call-etf-tax.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "커버드콜 ETF 분배금에는 세금이 얼마나 붙나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "국내 주식을 기초로 한 국내 상장 커버드콜 ETF는 분배금 가운데 배당 재원에만 15.4%가 붙습니다. 옵션 프리미엄 재원은 국내 장내파생상품 매매차익으로 보아 과세에서 빠집니다(소득세법 시행령 제26조의2 제4항). 실제 세금은 분배금과 과표기준가 증가분 중 작은 금액에 15.4%를 곱해 계산합니다. 운용사 공지 예시처럼 연간 분배금의 30%만 과세되면 실효 세율은 4.6% 수준입니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "같은 ETF인데 달마다 세금이 다른 이유는 무엇인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "분배금은 배당 재원과 옵션 프리미엄 재원을 섞어서 나가고, 과세되는 배당 재원이 옵션 프리미엄보다 먼저 분배되기 때문입니다. 국내 기업 배당이 몰리는 1~3월과 분기 말에는 과세 비중이 100%까지 올라가고, 배당이 없는 달은 0%가 되기도 합니다. 운용사가 매월 공시하는 주당 과세표준액으로 그 달의 세금을 확인할 수 있습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "분배금을 받으려면 언제까지 사야 하나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "지급기준일 2영업일 전까지 매수를 마쳐야 합니다. 국내 주식시장은 체결일로부터 2영업일 뒤에 결제되므로, 지급기준일 당일이나 하루 전에 사면 명부에 이름이 오르지 않습니다. 지급기준일 직전 영업일이 분배락일이고, 현금은 보통 지급기준일 이후 2~7영업일 사이에 들어옵니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "분배락이 나면 손해인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "분배금은 ETF 안에 쌓인 현금을 밖으로 꺼내 주는 것이어서, 꺼낸 만큼 기준가가 내려갑니다. 기준가 1만원짜리 ETF가 100원을 분배하면 분배락일 기준가는 9,900원이 되고, 여기에 세후 분배금이 더해집니다. 국내형에서 과세 비중이 30%라면 세금 4.62원이 빠져 총액은 9,995.38원이 됩니다. 분배금을 받는다고 자산이 늘지 않고, 세금만큼 줄어듭니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "해외 지수 커버드콜 ETF도 세금이 같나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "다릅니다. 국내에 상장돼 있어도 나스닥100 같은 해외 지수를 기초로 하면 옵션 프리미엄도 배당소득으로 과세됩니다. 분배금 전액에 15.4%가 붙고, 매도할 때 매매차익에도 배당소득세가 적용됩니다. 미국 증시에 직접 상장된 커버드콜 ETF는 미국에서 15%를 원천징수하고, 국내에서는 매매차익에 양도소득세 22%(연 250만원 공제)가 붙습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "커버드콜 ETF를 ISA에 담으면 유리한가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "커버드콜만 담는다면 유리하다고 단정할 수 없습니다. ISA는 계좌 안에서 생긴 이익을 모두 합쳐 200만원을 넘는 금액에 9.9%를 매기므로, 일반 계좌에서 비과세인 옵션 프리미엄 재원도 ISA에서는 과세 대상 이익에 들어갑니다. 투자금 1억원, 연 분배금 1,500만원, 과세 비중 30%로 계산하면 일반 계좌 세금은 69만 3,000원, ISA 일반형은 128만 7,000원입니다. 세금만 보면 일반 계좌가 낮습니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "2026년 고배당 분리과세가 커버드콜 분배금에도 적용되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "적용되지 않습니다. 2026년 1월 1일 이후 지급분부터 시행된 고배당기업 배당소득 분리과세(조세특례제한법 제104조의27)는 고배당 상장법인의 주식을 직접 보유한 거주자가 그 회사에서 받은 현금배당만 대상으로 합니다. ETF와 펀드의 분배금은 제외되므로 커버드콜 분배금은 기존처럼 15.4% 원천징수로 계산합니다." }
+        },
+        {
+          "@type": "Question",
+          "name": "금융소득 2,000만원을 넘으면 어떻게 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "커버드콜 ETF에서 실제로 과세된 금액이 이자·배당과 합쳐 연 2,000만원을 넘으면 초과분이 근로·사업소득과 합산되어 6~45% 구간으로 다시 계산됩니다. 비과세인 옵션 프리미엄 재원은 이 합계에 들어가지 않습니다. 2,000만원 이하라면 14%(지방소득세 포함 15.4%) 원천징수로 과세가 끝납니다." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html"><span class="brand-mark">배</span>배당설계</a>
+    <nav class="nav">
+      <a href="index.html">계산기</a>
+      <a href="guide.html">세금 기준</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap article">
+  <h1>커버드콜 ETF 배당금, 세금은 왜 분배금의 15.4%보다 적을까</h1>
+  <p class="lead">커버드콜 ETF에서 분배금 100만원을 받고 원천징수된 세금이 4만 6,000원이었다면 계산이 틀린 게 아닙니다. 국내 주식을 기초로 한 상품은 <b>배당 재원에만</b> 15.4%가 붙고, 옵션 프리미엄 재원은 과세에서 빠집니다. 다만 배당이 몰리는 달에는 분배금 전액이 과세되기도 합니다. 과세 비중과 분배락 일정, 계좌 선택까지 2026년 기준으로 정리했습니다. 마지막 확인: 2026년 12월 15일.</p>
+
+  <div class="box" id="summary">
+    <b>3줄 요약</b>
+    <ul>
+      <li>국내주식 커버드콜 ETF의 분배금은 <b>배당 재원(15.4% 과세) + 옵션 프리미엄 재원(비과세)</b>으로 나뉩니다. 근거는 소득세법 시행령 제26조의2 제4항이고, 실제 세금은 <b>분배금과 과표기준가 증가분 중 작은 금액 × 15.4%</b>입니다.</li>
+      <li>과세 비중은 달마다 0~100%로 달라집니다. 연간 30%만 과세되면 실효 세율은 <b>4.62%</b>. 1억원·분배율 15% 기준 연 세금은 <b>69만 3,000원</b>입니다.</li>
+      <li>같은 커버드콜이라도 <b>해외 지수 기초</b>면 분배금 전액이 과세입니다. 그리고 커버드콜만 ISA에 담으면, 일반 계좌에서 비과세인 프리미엄까지 9.9% 과세 대상이 되어 <b>세금이 오히려 늘 수 있습니다</b>.</li>
+    </ul>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <b>이 글의 목차</b>
+    <ol>
+      <li><a href="#source">분배금은 어디서 나오고, 어디에 세금이 붙나</a></li>
+      <li><a href="#ratio">같은 100만원인데 세금이 0원에서 15만 4,000원</a></li>
+      <li><a href="#monthly">배당 몰리는 달에 세금이 커지는 이유</a></li>
+      <li><a href="#dates">분배락·지급기준일·지급일 — 언제까지 사야 받나</a></li>
+      <li><a href="#amount">투자금별 연간 세금</a></li>
+      <li><a href="#account">일반·ISA·연금, 커버드콜은 어디에 담나</a></li>
+      <li><a href="#law2026">2026년에 달라진 것과 그대로인 것</a></li>
+      <li><a href="#yield">분배율 15%의 함정 — 원금이 줄어드는 구조</a></li>
+      <li><a href="#faq">자주 묻는 질문</a></li>
+    </ol>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       광고 지면 · 본문 상단 (covered-call-top)
+       애드센스 승인 후: 아래 .house-ad 블록을 지우고 <ins> 주석을 풀면 됩니다.
+       <ins class="adsbygoogle" style="display:block"
+            data-ad-client="ca-pub-0000000000000000"
+            data-ad-slot="0000000000"
+            data-ad-format="auto" data-full-width-responsive="true"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+       카카오 애드핏을 쓸 경우: <ins class="kakao_ad_area" style="display:none;" data-ad-unit="DAN-XXXXXXX" data-ad-width="320" data-ad-height="100"></ins>
+  ═══════════════════════════════════════════════════════════════ -->
+  <aside class="ad-slot" aria-label="광고">
+    <a class="house-ad" href="index.html">
+      <span class="ad-tag">AD</span>
+      <span class="house-ad-body">
+        <b>커버드콜을 내 계좌에 넣으면 월 얼마가 남을까</b>
+        <span>투자금·분배율·계좌만 넣으면 세후 월 배당금과 12개월 입금 달력을 보여줍니다</span>
+      </span>
+      <span class="house-ad-arrow" aria-hidden="true">→</span>
+    </a>
+  </aside>
+
+  <h2 id="source">1. 분배금은 어디서 나오고, 어디에 세금이 붙나</h2>
+  <p>ETF 분배금은 세법에서 <b>집합투자기구로부터의 이익</b>, 곧 배당소득입니다. 일반 계좌에서 받으면 배당소득세 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 여기까지는 배당 ETF와 같습니다.</p>
+  <p>커버드콜이 다른 지점은 <b>분배금의 재원</b>입니다. 커버드콜 ETF는 주식을 들고 있으면서 그 위에 콜옵션을 팔아 프리미엄을 받습니다. 그래서 분배금은 두 덩어리가 섞여 있습니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>분배금 재원</th><th>세법상 성격</th><th>국내주식 커버드콜</th><th>국내 상장 해외지수 커버드콜</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>보유 주식의 배당<br><span style="font-size:12px;color:#5a6478">채권 이자 포함</span></td>
+        <td>집합투자기구로부터의 이익<br><span style="font-size:12px;color:#5a6478">배당소득</span></td>
+        <td><b>15.4% 과세</b></td>
+        <td><b>15.4% 과세</b></td>
+      </tr>
+      <tr>
+        <td>콜옵션 매도 프리미엄</td>
+        <td>국내 장내파생상품<br>매매차익</td>
+        <td><b>비과세</b><br><span style="font-size:12px;color:#5a6478">시행령 제26조의2 ④</span></td>
+        <td>배당소득으로 과세<br><span style="font-size:12px;color:#5a6478">제외 규정이 적용되지 않음</span></td>
+      </tr>
+      <tr>
+        <td>ETF를 팔 때 생기는 차익</td>
+        <td>보유기간 과세</td>
+        <td>차익과 과표기준가 증가분 중 작은 금액에 15.4%</td>
+        <td>차익과 과표기준가 증가분 중 작은 금액에 15.4%</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p>비과세의 근거는 <b>소득세법 시행령 제26조의2 제4항</b>입니다. 집합투자기구가 국내 증권시장에 상장된 증권, 그리고 그것을 기초로 한 장내파생상품을 거래하거나 평가해 낸 손익은 배당소득에 포함하지 않는다는 조항입니다. 코스피200 콜옵션을 국내 거래소에서 매도해 받은 프리미엄이 여기에 해당합니다. 삼성자산운용은 2025년 4월 22일 공지에서 이 조항을 근거로 KODEX 200타겟위클리커버드콜(498400)과 KODEX 금융고배당TOP10타겟위클리커버드콜(498410)의 분배금 가운데 과세되는 금액을 따로 안내하고 있습니다.</p>
+  <div class="alert info">
+    <b>실제 세금 계산식</b><br>
+    세금 = <b>min(분배금, 과표기준가 증가분) × 15.4%</b><br>
+    과표기준가는 ETF 기준가격에서 배당소득에 포함되지 않는 손익(국내 주식 매매차익, 국내 장내파생상품 손익)을 빼고 계산한 세금용 기준가격입니다. 운용사가 공시하는 <b>주당 과세표준액</b>이 이 값입니다.
+  </div>
+  <p>여기서 한 가지를 분명히 해 두겠습니다. <b>커버드콜 ETF 전체가 비과세라는 뜻이 아닙니다.</b> 국내형도 배당 재원은 그대로 과세됩니다. 그리고 해외 지수를 기초로 하면 옵션 프리미엄까지 배당소득으로 잡혀 분배금 전액이 과세 대상이 됩니다. "커버드콜은 세율이 4%대"라는 말은 <b>국내주식 기초 + 그해 과세 비중이 낮았던 경우</b>에만 맞는 이야기입니다.</p>
+
+  <h2 id="ratio">2. 같은 100만원인데 세금이 0원에서 15만 4,000원</h2>
+  <p>분배금 100만원을 받았을 때, 그 회차의 과세 비중에 따라 세금이 이렇게 달라집니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>과세 비중</th><th>과세 금액</th><th>원천징수 세금</th><th>실수령액</th><th>실효 세율</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>0%</td><td>0원</td><td><b>0원</b></td><td>1,000,000원</td><td>0%</td></tr>
+      <tr><td>25%</td><td>250,000원</td><td>38,500원</td><td>961,500원</td><td>3.85%</td></tr>
+      <tr><td>30%</td><td>300,000원</td><td>46,200원</td><td>953,800원</td><td>4.62%</td></tr>
+      <tr><td>50%</td><td>500,000원</td><td>77,000원</td><td>923,000원</td><td>7.70%</td></tr>
+      <tr><td>100%</td><td>1,000,000원</td><td><b>154,000원</b></td><td>846,000원</td><td>15.40%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>같은 ETF, 같은 금액인데 세금이 0원에서 15만 4,000원까지 벌어집니다. 그래서 "커버드콜 세금은 4.6%"라거나 "15.4%"라고 한 숫자로 단정하면 둘 다 틀립니다. <b>어느 달에 얼마를 받았는지</b>가 실제 세금을 정합니다.</p>
+  <p class="figure-note">표의 과세 비중은 설명을 위한 가정입니다. 실제 비중은 운용사가 회차마다 공시하는 주당 분배금과 주당 과세표준액으로 확인합니다. 과세표준액이 0원인 달도 실제로 있습니다.</p>
+
+  <h2 id="monthly">3. 배당 몰리는 달에 세금이 커지는 이유</h2>
+  <p>이유는 분배 순서에 있습니다. 세법상 <b>과세되는 배당 재원이 옵션 프리미엄보다 먼저 분배</b>됩니다. 3월처럼 국내 기업이 결산배당을 지급하는 달에는 배당 재원이 먼저 채워지고, 그 달 분배금이 통째로 과세되기도 합니다.</p>
+  <p>삼성자산운용이 공개한 월별 과세 비중 예시(시뮬레이션)를 보면 편차가 뚜렷합니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>지급기준일(예시)</th><th>주당 분배금</th><th>과세 금액</th><th>비과세 금액</th><th>과세 비중</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1월 중순</td><td>142원</td><td>43원</td><td>99원</td><td>30%</td></tr>
+      <tr><td>2월 중순</td><td>142원</td><td>—</td><td>142원</td><td>0%</td></tr>
+      <tr><td>3월 중순</td><td>142원</td><td>50원</td><td>92원</td><td>35%</td></tr>
+      <tr><td>4월 중순</td><td>142원</td><td>60원</td><td>82원</td><td>42%</td></tr>
+      <tr><td>7월 중순</td><td>142원</td><td>31원</td><td>111원</td><td>22%</td></tr>
+      <tr><td>8월 중순</td><td>142원</td><td>1원</td><td>141원</td><td>1%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>발췌한 표지만 봐도 0%에서 42%까지 오갑니다. 다른 상품(KODEX 금융고배당TOP10타겟위클리커버드콜)은 3월과 4월 지급분이 <b>100% 과세</b>로 표시되어 있습니다. 배당이 많은 달에는 옵션 프리미엄으로 만든 수익이 펀드 안에 남아 있다가 다음 분배나 매도 시점에 비과세로 돌아오지만, 그 달 받은 현금에는 세금이 붙는 구조입니다.</p>
+  <div class="alert warn">
+    <b>1년 합계로 봐야 합니다.</b> 3월에 세금이 많이 빠졌다고 "이 ETF는 세금이 세다"고 판단하면 어긋납니다. 반대로 몇 달만 보고 "세금이 거의 없다"고 기대해도 안 됩니다. 연간 과세 금액 합계가 금융소득 2,000만원 판정에도 쓰이므로, 12개월 치 과세표준액을 더해 두는 편이 안전합니다.
+  </div>
+
+  <h2 id="dates">4. 분배락·지급기준일·지급일 — 언제까지 사야 받나</h2>
+  <p>날짜는 네 단계로 흐르고, 서로 다른 날입니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>단계</th><th>무슨 일이 일어나나</th><th>투자자가 할 일</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>분배락 전일</td><td>이날까지 매수한 사람이 이번 분배금을 받습니다</td><td>장 마감 전까지 매수해 보유</td></tr>
+      <tr><td>분배락일</td><td>지급기준일 직전 영업일. 분배금만큼 기준가가 내려간 채 거래가 시작됩니다</td><td>이날 사면 이번 분배금은 없습니다</td></tr>
+      <tr><td>지급기준일</td><td>분배금을 받을 명부가 확정됩니다</td><td>보통 분배락일 다음 영업일</td></tr>
+      <tr><td>지급일</td><td>세금을 뗀 현금이 계좌에 들어옵니다</td><td>지급기준일 이후 2~7영업일, 운용사 공지로 확인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>핵심은 <b>T+2 결제</b>입니다. 주식은 체결일로부터 2영업일 뒤에 결제되므로, 지급기준일 명부에 이름이 오르려면 <b>2영업일 전</b>까지 매수를 마쳐야 합니다. 예를 들어 지급기준일이 4월 30일 수요일이면 4월 28일 월요일 장 마감 전에 사야 하고, 4월 29일에 사면 결제가 5월 2일이라 이번 분배금은 받지 못합니다.</p>
+  <p>가격은 왜 내려갈까요. 분배금은 ETF 안에 쌓인 현금을 밖으로 꺼내 주는 것입니다. 꺼낸 만큼 순자산이 줄어 기준가도 낮아집니다. 근거는 자본시장법 제242조(이익금의 분배)와 거래소의 기준가격 산정 방식입니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>구분</th><th>기준가 10,000원 · 주당 분배 100원 (가정)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>분배 전 평가금액</td><td>10,000원</td></tr>
+      <tr><td>분배락 후 기준가</td><td>9,900원</td></tr>
+      <tr><td>원천징수 세금 (과세 비중 30%)</td><td>4.62원</td></tr>
+      <tr><td>세후 분배금</td><td>95.38원</td></tr>
+      <tr><td>합계</td><td><b>9,995.38원</b> — 세금 4.62원만큼 줄어듭니다</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="figure-note">국내형 커버드콜에서 과세 비중이 100%라면 세금이 15.4원이 되어 합계는 9,984.60원입니다. 분배락을 노리고 분배 직전에 사서 직후에 파는 방식은 분배금과 가격 하락이 상쇄되고 세금과 수수료만 남습니다.</p>
+
+  <h2 id="amount">5. 투자금별 연간 세금</h2>
+  <p><b>연 분배율 15%, 연간 과세 비중 30%</b>(과세 재원 4.5%)를 가정했습니다. 분배금을 재투자하지 않고, 분배율이 1년 내내 같다고 본 값입니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>투자금</th><th>연 분배금</th><th>과세 금액</th><th>연 세금</th><th>세후 분배금</th><th>월 환산</th></tr>
+    </thead>
+    <tbody>
+      <tr><td style="white-space:nowrap">1,000만 원</td><td>1,500,000원</td><td>450,000원</td><td><b>69,300원</b></td><td>1,430,700원</td><td>119,225원</td></tr>
+      <tr><td style="white-space:nowrap">3,000만 원</td><td>4,500,000원</td><td>1,350,000원</td><td><b>207,900원</b></td><td>4,292,100원</td><td>357,675원</td></tr>
+      <tr><td style="white-space:nowrap">5,000만 원</td><td>7,500,000원</td><td>2,250,000원</td><td><b>346,500원</b></td><td>7,153,500원</td><td>596,125원</td></tr>
+      <tr><td style="white-space:nowrap">1억 원</td><td>15,000,000원</td><td>4,500,000원</td><td><b>693,000원</b></td><td>14,307,000원</td><td>1,192,250원</td></tr>
+      <tr><td style="white-space:nowrap">2억 원</td><td>30,000,000원</td><td>9,000,000원</td><td><b>1,386,000원</b></td><td>28,614,000원</td><td>2,384,500원</td></tr>
+      <tr><td style="white-space:nowrap">3억 원</td><td>45,000,000원</td><td>13,500,000원</td><td><b>2,079,000원</b></td><td>42,921,000원</td><td>3,576,750원</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>세금은 모든 구간에서 분배금의 <b>4.62%</b>입니다. 과세 비중이 30%인 해에는 이 정도이고, 배당이 몰린 해에 50%까지 올라가면 1억 원 기준 세금이 115만 5,000원으로 늘어납니다. 같은 1억 원이라도 해마다 40만 원 이상 차이가 나는 셈입니다.</p>
+  <div class="alert info">
+    <b>해외 지수 커버드콜과 비교하면</b><br>
+    1억 원·연 분배금 1,500만원 기준으로, 국내형(과세 30%)은 세금 <b>69만 3,000원</b>, 국내 상장 해외지수형(전액 과세)은 <b>231만 원</b>입니다. 같은 금액을 받아도 <b>161만 7,000원</b> 차이가 납니다. 미국 상장 커버드콜은 미국에서 15%를 떼고, 국내에서 매매차익에 양도소득세 22%(연 250만원 공제)가 붙습니다.
+  </div>
+
+  <h2 id="account">6. 일반·ISA·연금, 커버드콜은 어디에 담나</h2>
+  <p>여기가 커버드콜에서 가장 많이 어긋나는 부분입니다. <b>ISA가 항상 유리하지 않습니다.</b></p>
+  <p>ISA는 계좌 안에서 생긴 이익을 전부 합쳐 200만원(서민형 400만원)을 넘는 금액에 9.9%를 매깁니다. 일반 계좌에서 비과세로 빠지는 옵션 프리미엄 재원도 <b>ISA 안에서는 계좌 이익</b>이라 과세 대상에 들어갑니다. 반대로 연금계좌는 인출할 때 연금소득세 3.3~5.5%로 정리되므로 비과세 재원까지 낮은 세율로 넘어갑니다.</p>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>계좌</th><th>과세 기준</th><th>1억 원·분배 1,500만원 기준 세금</th><th>비고</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>일반 계좌</td>
+        <td>과세 재원 450만원 × 15.4%</td>
+        <td><b>693,000원</b></td>
+        <td>비과세 재원 1,050만원은 세금 0원</td>
+      </tr>
+      <tr>
+        <td>ISA 일반형</td>
+        <td>(계좌이익 1,500만 − 200만) × 9.9%</td>
+        <td>1,287,000원</td>
+        <td>만기 정산. 비과세 재원도 이익에 포함</td>
+      </tr>
+      <tr>
+        <td>ISA 서민형</td>
+        <td>(1,500만 − 400만) × 9.9%</td>
+        <td>1,089,000원</td>
+        <td>총급여 5,000만원 이하 등 요건 충족 시</td>
+      </tr>
+      <tr>
+        <td>연금저축·IRP</td>
+        <td>연금수령 시 3.3~5.5%</td>
+        <td>495,000~825,000원</td>
+        <td>과세이연. 55세 전 해지하면 16.5%</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p>숫자만 보면 <b>일반 계좌가 ISA보다 59만 4,000원 적게 냅니다.</b> 배당 ETF를 ISA에 넣으면 절세가 되는 것과 정반대 결과입니다. 이유는 단순합니다. 배당 ETF는 분배금 전액이 과세되니 ISA의 9.9%가 유리하지만, 국내형 커버드콜은 이미 일반 계좌에서 70%가 비과세라 ISA에 넣는 순간 그 부분에 세금이 새로 생깁니다.</p>
+  <div class="alert warn">
+    <b>그래서 계좌는 이렇게 나눕니다.</b> 커버드콜 비중이 큰 포트폴리오라면 <b>일반 계좌 + 연금계좌</b>가 기본이고, ISA는 배당주·리츠·해외지수 ETF처럼 <b>과세 재원이 큰 자산</b>에 쓰는 편이 낫습니다. ISA에 커버드콜을 섞어야 한다면 계좌 전체 이익에서 200만원 비과세가 얼마나 회수되는지를 계산해 보고 결정해야 합니다.
+  </div>
+  <p class="figure-note">표는 분배금만 비교한 값입니다. 매도차익, ETF 보수, 분배 재투자 여부, ISA 의무기간 3년은 넣지 않았습니다. ISA는 3년을 채우지 않고 해지하면 비과세 혜택을 반납하고, 연금계좌는 55세 전 인출 시 16.5%가 붙습니다. 계좌별 세금 구조는 <a href="isa-vs-general.html">ISA vs 일반 계좌 세금 차이</a>에 정리해 두었습니다.</p>
+
+  <h2 id="law2026">7. 2026년에 달라진 것과 그대로인 것</h2>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr><th>항목</th><th>2026년 기준</th><th>커버드콜 분배금에 미치는 영향</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>배당소득 원천징수</td>
+        <td>15.4% (소득세 14% + 지방소득세 1.4%)</td>
+        <td>과세 재원에 그대로 적용</td>
+      </tr>
+      <tr>
+        <td>금융소득종합과세</td>
+        <td>이자·배당 합계 연 2,000만원 초과 시 초과분 합산, 6~45%</td>
+        <td>과세된 금액만 합계에 포함. 비과세 재원은 제외</td>
+      </tr>
+      <tr>
+        <td>고배당기업 배당소득 분리과세<br><span style="font-size:12px;color:#5a6478">조특법 제104조의27, 2026.1.1 지급분부터</span></td>
+        <td>2,000만원 이하 14%, 초과~3억 20%, 3억~50억 25%, 50억 초과 30% (지방세 별도)</td>
+        <td><b>ETF·펀드 분배금은 대상 아님</b>. 커버드콜은 적용되지 않음</td>
+      </tr>
+      <tr>
+        <td>ISA</td>
+        <td>200만원(서민형 400만원) 비과세, 초과분 9.9%</td>
+        <td>계좌이익 전체에 적용되므로 비과세 재원도 과세</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+  <p>2026년 세제개편으로 새로 생긴 <b>고배당기업 배당소득 분리과세</b>는 커버드콜 ETF 투자자에게 해당되지 않습니다. 이 특례는 배당성향 40% 이상(또는 25% 이상이면서 배당 10% 이상 증가)인 고배당 상장법인의 주식을 <b>직접 보유한 거주자</b>가 그 회사에서 받은 현금배당만 대상으로 합니다. ETF와 펀드의 분배금은 제외된다고 국세청·기획재정부가 안내했습니다. 고배당주를 담은 ETF라도 분배금은 기존 15.4% 원천징수로 계산합니다.</p>
+  <p>그래서 커버드콜 투자자가 2,000만원 선을 관리할 때 봐야 할 숫자는 <b>분배금 총액이 아니라 과세 금액 합계</b>입니다. 연 분배금이 3,000만원이어도 과세 비중이 30%라면 금융소득에 잡히는 금액은 900만원입니다. 반대로 배당이 몰린 해에 과세 비중이 70%까지 올라가면 같은 분배금이 2,100만원으로 잡혀 종합과세 대상이 됩니다. 2,000만원 선의 세금·건강보험료 영향은 <a href="dividend-health-insurance.html">배당금 2,000만원 초과 종합소득세·건강보험료</a>에서 따로 정리했습니다.</p>
+
+  <h2 id="yield">8. 분배율 15%의 함정 — 원금이 줄어드는 구조</h2>
+  <p>커버드콜 ETF의 분배율이 높은 데는 이유가 있습니다. 콜옵션을 팔면 프리미엄을 받는 대신 <b>기초자산이 행사가격 위로 오르는 몫을 포기</b>합니다. 상승장에서는 지수를 그대로 따라가는 ETF보다 덜 오르고, 하락장에서는 하락을 프리미엄으로 일부 막아 줍니다. 분배금은 그 프리미엄과 배당을 현금으로 꺼내 주는 것입니다.</p>
+  <p>그래서 <b>분배율은 수익률이 아닙니다.</b> 연 15%를 분배해도 ETF 가격이 그만큼 오르지 않으면 총수익은 15%가 되지 않고, 원금이 줄어듭니다. 계산기에서 성장률을 마이너스로 넣으면 12개월 뒤 원금과 분배금 합계가 어떻게 되는지 볼 수 있습니다.</p>
+  <div class="alert warn">
+    <b>금융감독원도 2024년 7월</b> 커버드콜 ETF의 명칭과 수익구조에 대해 소비자경보 <b>주의</b> 등급을 냈습니다. 목표 분배율을 확정 수익으로 오인할 수 있다는 점이 이유였습니다. 분배율이 높다는 광고 문구와 실제 총수익률은 다른 이야기입니다.
+  </div>
+
+  <div class="box" id="cta">
+    <b>같은 커버드콜, 계좌를 바꾸면 세후가 달라집니다</b>
+    <p style="margin:6px 0 10px">투자금과 분배율을 넣으면 일반·ISA(일반/서민)·연금계좌의 세후 결과를 나란히 보여줍니다. 12개월 입금 달력과 원금 침식까지 함께 계산합니다. 회원가입 없이 무료입니다.</p>
+    <p style="margin:0"><a href="index.html"><b>→ 세후 배당금 계산기 열기</b></a> · <a href="100m-dividend.html">1억 배당금이면 월 얼마인지 보기</a></p>
+  </div>
+
+  <h2 id="faq">9. 자주 묻는 질문</h2>
+  <h3>커버드콜 ETF 분배금에는 세금이 얼마나 붙나요?</h3>
+  <p>국내 주식을 기초로 한 국내 상장 커버드콜 ETF는 분배금 가운데 배당 재원에만 15.4%가 붙습니다. 옵션 프리미엄 재원은 국내 장내파생상품 매매차익으로 보아 과세에서 빠집니다(소득세법 시행령 제26조의2 제4항). 실제 세금은 분배금과 과표기준가 증가분 중 작은 금액에 15.4%를 곱해 계산합니다. 운용사 공지 예시처럼 연간 분배금의 30%만 과세되면 실효 세율은 4.6% 수준입니다.</p>
+  <h3>같은 ETF인데 달마다 세금이 다른 이유는 무엇인가요?</h3>
+  <p>분배금은 배당 재원과 옵션 프리미엄 재원을 섞어서 나가고, 과세되는 배당 재원이 옵션 프리미엄보다 먼저 분배되기 때문입니다. 국내 기업 배당이 몰리는 1~3월과 분기 말에는 과세 비중이 100%까지 올라가고, 배당이 없는 달은 0%가 되기도 합니다. 운용사가 매월 공시하는 주당 과세표준액으로 그 달의 세금을 확인할 수 있습니다.</p>
+  <h3>분배금을 받으려면 언제까지 사야 하나요?</h3>
+  <p>지급기준일 2영업일 전까지 매수를 마쳐야 합니다. 국내 주식시장은 체결일로부터 2영업일 뒤에 결제되므로, 지급기준일 당일이나 하루 전에 사면 명부에 이름이 오르지 않습니다. 지급기준일 직전 영업일이 분배락일이고, 현금은 보통 지급기준일 이후 2~7영업일 사이에 들어옵니다.</p>
+  <h3>분배락이 나면 손해인가요?</h3>
+  <p>분배금은 ETF 안에 쌓인 현금을 밖으로 꺼내 주는 것이어서, 꺼낸 만큼 기준가가 내려갑니다. 기준가 1만원짜리 ETF가 100원을 분배하면 분배락일 기준가는 9,900원이 되고, 여기에 세후 분배금이 더해집니다. 국내형에서 과세 비중이 30%라면 세금 4.62원이 빠져 총액은 9,995.38원이 됩니다. 분배금을 받는다고 자산이 늘지 않고, 세금만큼 줄어듭니다.</p>
+  <h3>해외 지수 커버드콜 ETF도 세금이 같나요?</h3>
+  <p>다릅니다. 국내에 상장돼 있어도 나스닥100 같은 해외 지수를 기초로 하면 옵션 프리미엄도 배당소득으로 과세됩니다. 분배금 전액에 15.4%가 붙고, 매도할 때 매매차익에도 배당소득세가 적용됩니다. 미국 증시에 직접 상장된 커버드콜 ETF는 미국에서 15%를 원천징수하고, 국내에서는 매매차익에 양도소득세 22%(연 250만원 공제)가 붙습니다.</p>
+  <h3>커버드콜 ETF를 ISA에 담으면 유리한가요?</h3>
+  <p>커버드콜만 담는다면 유리하다고 단정할 수 없습니다. ISA는 계좌 안에서 생긴 이익을 모두 합쳐 200만원을 넘는 금액에 9.9%를 매기므로, 일반 계좌에서 비과세인 옵션 프리미엄 재원도 ISA에서는 과세 대상 이익에 들어갑니다. 투자금 1억원, 연 분배금 1,500만원, 과세 비중 30%로 계산하면 일반 계좌 세금은 69만 3,000원, ISA 일반형은 128만 7,000원입니다. 세금만 보면 일반 계좌가 낮습니다.</p>
+  <h3>2026년 고배당 분리과세가 커버드콜 분배금에도 적용되나요?</h3>
+  <p>적용되지 않습니다. 2026년 1월 1일 이후 지급분부터 시행된 고배당기업 배당소득 분리과세(조세특례제한법 제104조의27)는 고배당 상장법인의 주식을 직접 보유한 거주자가 그 회사에서 받은 현금배당만 대상으로 합니다. ETF와 펀드의 분배금은 제외되므로 커버드콜 분배금은 기존처럼 15.4% 원천징수로 계산합니다.</p>
+  <h3>금융소득 2,000만원을 넘으면 어떻게 되나요?</h3>
+  <p>커버드콜 ETF에서 실제로 과세된 금액이 이자·배당과 합쳐 연 2,000만원을 넘으면 초과분이 근로·사업소득과 합산되어 6~45% 구간으로 다시 계산됩니다. 비과세인 옵션 프리미엄 재원은 이 합계에 들어가지 않습니다. 2,000만원 이하라면 14%(지방소득세 포함 15.4%) 원천징수로 과세가 끝납니다.</p>
+
+  <p class="note" style="margin-top:18px">
+    근거: 소득세법 제17조 제1항 제5호·제129조, 소득세법 시행령 제26조의2 제4항(2026. 10. 1. 시행), 소득세법 시행규칙 제13조, 지방세법 제103조의13,
+    조세특례제한법 제104조의27(2025. 12. 23. 신설)과 같은 법 시행령 제104조의24,
+    삼성자산운용 공지 「국내주식 커버드콜 ETF 분배금 과세 관련 안내사항」(2025. 4. 22),
+    국세청 보도참고자료(2026. 3. 9), 금융감독원 소비자경보(2024. 7.), 자본시장법 제242조를 2026년 12월에 확인해 정리했습니다.
+    운용사가 공시하는 주당 과세표준액과 실제 원천징수 내역이 우선하며, 개인의 다른 소득·계좌 구성에 따라 실제 세금은 달라집니다.
+    투자 판단 전 증권사·국세청(126) 안내를 확인하세요.
+  </p>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       광고 지면 · 본문 하단 (covered-call-bottom)
+       <ins class="adsbygoogle" style="display:block"
+            data-ad-client="ca-pub-0000000000000000"
+            data-ad-slot="0000000000"
+            data-ad-format="auto" data-full-width-responsive="true"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  ═══════════════════════════════════════════════════════════════ -->
+  <aside class="ad-slot" aria-label="광고">
+    <a class="house-ad" href="guide.html#accounts">
+      <span class="ad-tag">AD</span>
+      <span class="house-ad-body">
+        <b>계좌별 과세 시점, 표 하나로 정리</b>
+        <span>일반·ISA·연금의 과세 시점과 한도, 계산기가 쓰는 기준을 근거와 함께</span>
+      </span>
+      <span class="house-ad-arrow" aria-hidden="true">→</span>
+    </a>
+  </aside>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       제휴 영역 (쿠팡 파트너스) — covered-call-etf-tax.html
+       href는 파트너스에서 발급한 단축 링크입니다(2026-12-12).
+       따박따박 jpOjxD3Mqq · 처음공부 jpOk9ZvBL3 · 스타벅스 jpOnEfXRam
+  ═══════════════════════════════════════════════════════════════ -->
+  <section class="affiliate" id="books" aria-labelledby="books-title">
+    <h2 id="books-title" style="margin-top:0">분배금 구조를 더 깊게 보려면</h2>
+    <p class="affiliate-sub">세금 계산식은 금방 익히지만, 어떤 상품을 어떤 계좌에 얼마씩 담을지는 책에서 채우는 편이 빠릅니다.</p>
+    <div class="book-grid">
+      <a class="book" href="https://link.coupang.com/a/jpOjxD3Mqq" target="_blank" rel="sponsored noopener">
+        <span class="book-cover" aria-hidden="true">따박따박<br>배당 월급</span>
+        <span class="book-meta">
+          <b>남들 차트 볼 때 나는 따박따박 배당 월급 받는다</b>
+          <span class="book-author">차창희 · 매일경제신문사</span>
+          <span class="book-why">월배당 ETF와 세금까지 다룸</span>
+        </span>
+      </a>
+      <a class="book" href="https://link.coupang.com/a/jpOk9ZvBL3" target="_blank" rel="sponsored noopener">
+        <span class="book-cover alt1" aria-hidden="true">배당투자<br>처음공부</span>
+        <span class="book-meta">
+          <b>배당투자 처음공부</b>
+          <span class="book-author">이상규 · 이레미디어</span>
+          <span class="book-why">절세 방법까지 정리된 입문서</span>
+        </span>
+      </a>
+      <a class="book" href="https://link.coupang.com/a/jpOnEfXRam" target="_blank" rel="sponsored noopener">
+        <span class="book-cover alt2" aria-hidden="true">스타벅스<br>커피</span>
+        <span class="book-meta">
+          <b>나는 배당투자로 매일 스타벅스 커피를 공짜로 마신다</b>
+          <span class="book-author">송민섭 · 21세기북스</span>
+          <span class="book-why">포트폴리오 관리와 마인드셋</span>
+        </span>
+      </a>
+    </div>
+    <p class="affiliate-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 상품 가격과 추천 기준에는 영향이 없습니다.</p>
+  </section>
+
+  <section class="readmore" aria-labelledby="readmore-title">
+    <h2 id="readmore-title">이어서 보면 좋은 곳</h2>
+    <div class="readmore-grid">
+      <a class="readmore-card" href="dividend-health-insurance.html">
+        <b>배당금 2,000만원 초과, 세금과 건보료</b>
+        <span>종합소득세 합산 구조와 피부양자 탈락 기준, 지역가입자 보험료까지</span>
+      </a>
+      <a class="readmore-card" href="isa-vs-general.html">
+        <b>ISA vs 일반 계좌 세금 차이</b>
+        <span>투자원금별 연간 절세액과 비과세 200만원의 함정</span>
+      </a>
+      <a class="readmore-card" href="100m-dividend.html">
+        <b>1억 배당금이면 월 얼마</b>
+        <span>배당률 4·6·8·10·12%별 세전·세후·ISA 실수령액 비교표</span>
+      </a>
+    </div>
+  </section>
+
+  <p style="margin-top:22px"><a href="index.html">→ 계산기로 돌아가 내 숫자 넣어보기</a></p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="links">
+      <a href="index.html">계산기</a>
+      <a href="guide.html">세금 기준·계산 원리</a>
+      <a href="100m-dividend.html">1억 배당금 월 얼마</a>
+      <a href="isa-vs-general.html">ISA vs 일반 세금</a>
+      <a href="covered-call-etf-tax.html">커버드콜 ETF 세금</a>
+      <a href="dividend-health-insurance.html">2,000만원 초과 건보료</a>
+      <a href="about.html">운영자 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+    <div class="disclaimer">
+      본 서비스는 투자 자문이 아닌 참고용 계산 도구입니다. 투자 판단과 결과에 대한 책임은 이용자 본인에게 있습니다.
+      배당소득세율·금융소득 기준·계좌별 혜택은 법 개정에 따라 달라질 수 있으므로, 실제 신고 전 국세청 홈택스와 금융사 안내를 확인하세요.<br>
+      이 사이트는 광고와 제휴 링크로 운영됩니다(<a href="about.html#operation">운영 원칙</a>).<br>
+      © 2026 배당설계 · 문의: ttljeong010@naver.com
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
