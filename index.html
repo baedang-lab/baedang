@@ -24,6 +24,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:site_name" content="배당설계">
+<meta name="application-name" content="배당설계">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="배당설계 — 월배당 ETF 세후 현금흐름 설계기">
@@ -35,16 +36,38 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "배당설계",
-  "url": "https://baedang-lab.github.io/baedang/",
-  "applicationCategory": "FinanceApplication",
-  "operatingSystem": "Any (웹 브라우저)",
-  "inLanguage": "ko-KR",
-  "isAccessibleForFree": true,
-  "description": "투자금과 월배당 ETF 구성을 넣으면 세후 월 배당금, 12개월 입금 캘린더, ISA·연금저축 계좌별 절세 차이, 목표 월 배당까지 필요한 원금을 계산합니다.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
-  "publisher": { "@type": "Organization", "name": "배당설계" }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://baedang-lab.github.io/baedang/#website",
+      "name": "배당설계",
+      "alternateName": [
+        "배당설계 월배당 ETF 계산기",
+        "배당설계 — 월배당 ETF 세후 현금흐름 설계기"
+      ],
+      "url": "https://baedang-lab.github.io/baedang/",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@type": "Organization",
+        "name": "배당설계",
+        "url": "https://baedang-lab.github.io/baedang/"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://baedang-lab.github.io/baedang/#app",
+      "name": "배당설계",
+      "url": "https://baedang-lab.github.io/baedang/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "description": "투자금과 월배당 ETF 구성을 넣으면 세후 월 배당금, 12개월 입금 캘린더, ISA·연금저축 계좌별 절세 차이, 목표 월 배당까지 필요한 원금을 계산합니다.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "publisher": { "@type": "Organization", "name": "배당설계" },
+      "isPartOf": { "@id": "https://baedang-lab.github.io/baedang/#website" }
+    }
+  ]
 }
 </script>
 </head>
@@ -498,6 +521,14 @@
         <b>배당금 2,000만원 초과, 건보료까지</b>
         <span>종합소득세 합산과 피부양자 탈락 기준, 지역가입자 보험료 계산</span>
       </a>
+      <a class="readmore-card" href="dividend-ex-date.html">
+        <b>배당락일, 언제까지 사야 받을까</b>
+        <span>배당기준일 2영업일 전 매수 마감과 2026년 12월 결산배당 달력</span>
+      </a>
+      <a class="readmore-card" href="pension-savings-etf-tax.html">
+        <b>연금저축·IRP에서 월배당 ETF는</b>
+        <span>세액공제 900만원, 과세이연, 연금수령 3.3~5.5%와 중도해지 16.5%</span>
+      </a>
     </div>
   </section>
 
@@ -570,6 +601,8 @@
       <a href="isa-vs-general.html">ISA vs 일반 세금</a>
       <a href="covered-call-etf-tax.html">커버드콜 ETF 세금</a>
       <a href="dividend-health-insurance.html">2,000만원 초과 건보료</a>
+      <a href="dividend-ex-date.html">배당락일·매수 마감</a>
+      <a href="pension-savings-etf-tax.html">연금저축·IRP 세금</a>
       <a href="about.html">운영자 소개</a>
       <a href="privacy.html">개인정보처리방침</a>
     </div>
